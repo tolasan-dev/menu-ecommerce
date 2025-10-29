@@ -1,0 +1,223 @@
+/*  ------------------ define root ---------- */
+:root {
+  --primary: #dd4062;
+  --secondary: #ffdbe7;
+  --text: #292524;
+  --border: #e1e1e1;
+  --bg-color: linear-gradient(45deg, #f0cbd9 0%, #fff5f5 100%);
+}
+
+body {
+  font-family: "Poppin", sans-serif;
+  background: var(--bg-color);
+  color: var(--text);
+}
+
+/*---- Header Group ----- */
+.site-header {
+  background: var(--bg-color);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  padding: 0.5rem 0;
+}
+.site-header .navbar-brand img {
+  width: 90px;
+  height: 80px;
+  object-fit: cover;
+}
+
+/* Group of Chip Filter ----- */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0.9rem;
+  margin: 0.3rem 0.2rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1.5px solid var(--border);
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: #fff;
+  color: #555;
+}
+
+.chip.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+.chip:hover:not(.active) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.panel-menu {
+  background: linear-gradient(45deg, #f599bc 0%, #fff5f5 100%);
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+}
+
+/* Product Card */
+.product-card {
+  background: #fff;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid var(--border);
+  position: relative;
+  cursor: pointer;
+}
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(206, 39, 103, 0.25);
+}
+
+.product-img {
+  height: 280px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.product-card:hover .product-img {
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: 1.25rem;
+  z-index: 2;
+}
+
+.product-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #000;
+}
+
+.product-category {
+  font-size: 0.8rem;
+  color: #222;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--primary);
+}
+
+.old-price {
+  font-size: 0.9rem;
+  color: #999;
+  text-decoration: line-through;
+  margin-left: 0.5rem;
+}
+
+.badge-sale {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #ff3b30;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.5rem;
+  z-index: 3;
+}
+
+/* Hover Overlay + Social */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(101, 68, 80, 0.2);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.product-card:hover .overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icon {
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.social-icon:hover {
+  background: var(--primary);
+  color: #fff;
+  transform: translateY(-4px);
+}
+
+/* Rating */
+.stars {
+  color: #ffc107;
+  font-size: 0.9rem;
+}
+
+/* Clear Button */
+.btn-clear {
+  background: var(--gray);
+  border: 1.5px solid var(--border);
+  color: #555;
+  font-weight: 500;
+  border-radius: 2rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.25s ease;
+}
+.btn-clear:hover {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+.navbar-nav .nav-item .nav-link {
+  background-color: #ce276742;
+  border-radius: 50px;
+  padding: 10px;
+}
+.navbar-nav .nav-item:hover {
+  color: #ce2767df;
+}
+
+.btn-contact {
+  position: fixed;
+  top: 50%;
+  z-index: 100;
+  right: 0;
+  background-color: var(--primary);
+  color: #fff5f5;
+  rotate: 90deg;
+}
+.btn-contact:hover {
+  background-color: #a20c45df;
+  color: #e1e1e1;
+}
