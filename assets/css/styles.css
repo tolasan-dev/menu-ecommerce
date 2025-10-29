@@ -4,7 +4,7 @@
   --secondary: #ffdbe7;
   --text: #292524;
   --border: #e1e1e1;
-  --bg-color: linear-gradient(45deg, #f599bc 0%, #fff5f5 100%);
+  --bg-color: linear-gradient(45deg, #f0cbd9 0%, #fff5f5 100%);
 }
 
 body {
@@ -17,10 +17,11 @@ body {
 .site-header {
   background: var(--bg-color);
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-  padding: 1rem 0;
+  padding: 0.5rem 0;
 }
 .site-header .navbar-brand img {
-  width: 70px;
+  width: 90px;
+  height: 80px;
   object-fit: cover;
 }
 
@@ -52,8 +53,9 @@ body {
 }
 
 .panel-menu {
-  background-color: #ce276763;
+  background: linear-gradient(45deg, #f599bc 0%, #fff5f5 100%);
   border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
   padding: 1.5rem;
 }
 
@@ -204,4 +206,18 @@ body {
 }
 .navbar-nav .nav-item:hover {
   color: #ce2767df;
+}
+
+.btn-contact {
+  position: fixed;
+  top: 50%;
+  z-index: 100;
+  right: 0;
+  background-color: var(--primary);
+  color: #fff5f5;
+  rotate: 90deg;
+}
+.btn-contact:hover {
+  background-color: #a20c45df;
+  color: #e1e1e1;
 }
