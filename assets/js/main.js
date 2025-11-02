@@ -183,53 +183,99 @@ function renderStars(rating) {
 }
 
 // === Create Product Card ===
+// function createCard(product) {
+//   return `
+//           <div class="col-12 col-sm-6  col-md-3 product-item"
+//                data-brand="${product.brand}"
+//                data-color="${product.color}"
+//                data-size="${product.size.join(",")}"
+//                data-price="${product.price}">
+//             <a href="${product.link}" class="text-decoration-none">
+//               <div class="product-card position-relative">
+//                 ${product.sale ? '<span class="badge-sale">SALE</span>' : ""}
+//                 <img src="${
+//                   product.img
+//                 }" class="product-img w-100  rounded-4" alt="${product.title}">
+
+//                 <div class="overlay">
+//                   <div class="social-icons">
+//                     <a href="https://www.facebook.com/share/1Kdu76f2Yj/?mibextid=wwXIfr" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
+//                     <a href="https://www.instagram.com/tiny.storekh/" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+//                     <a href="https://www.tiktok.com/@tinystorekh" target="_blank" class="social-icon"><i class="bi bi-tiktok"></i></a>
+//                     <a href="https://t.me" target="_blank" class="social-icon"><i class="bi bi-telegram"></i></a>
+//                   </div>
+//                 </div>
+
+//                 <div class="product-info">
+//                   <div class="product-category">${product.category}</div>
+//                   <div class="product-title">${product.title}</div>
+//                   <div class="d-flex align-items-center mb-2">
+//                     <div class="stars me-2">${renderStars(product.rating)}</div>
+//                     <small class="text-muted">(${product.rating})</small>
+//                   </div>
+//                   <div>
+//                     <span class="price">$${product.price.toFixed(2)}</span>
+//                     ${
+//                       product.oldPrice
+//                         ? `<span class="old-price">$${product.oldPrice.toFixed(
+//                             2
+//                           )}</span>`
+//                         : ""
+//                     }
+//                   </div>
+//                 </div>
+//               </div>
+//             </a>
+//           </div>
+//         `;
+// }
+
 function createCard(product) {
   return `
-          <div class="col-12 col-sm-6 col-lg-4 product-item"
-               data-brand="${product.brand}"
-               data-color="${product.color}"
-               data-size="${product.size.join(",")}"
-               data-price="${product.price}">
-            <a href="${product.link}" class="text-decoration-none">
-              <div class="product-card position-relative">
-                ${product.sale ? '<span class="badge-sale">SALE</span>' : ""}
-                <img src="${
-                  product.img
-                }" class="product-img w-100  rounded-4" alt="${product.title}">
-                
-                <div class="overlay">
-                  <div class="social-icons">
-                    <a href="https://www.facebook.com/share/1Kdu76f2Yj/?mibextid=wwXIfr" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
-                    <a href="https://www.instagram.com/tiny.storekh/" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
-                    <a href="https://www.tiktok.com/@tinystorekh" target="_blank" class="social-icon"><i class="bi bi-tiktok"></i></a>
-                    <a href="https://t.me" target="_blank" class="social-icon"><i class="bi bi-telegram"></i></a>
-                  </div>
-                </div>
-
-                <div class="product-info">
-                  <div class="product-category">${product.category}</div>
-                  <div class="product-title">${product.title}</div>
-                  <div class="d-flex align-items-center mb-2">
-                    <div class="stars me-2">${renderStars(product.rating)}</div>
-                    <small class="text-muted">(${product.rating})</small>
-                  </div>
-                  <div>
-                    <span class="price">$${product.price.toFixed(2)}</span>
-                    ${
-                      product.oldPrice
-                        ? `<span class="old-price">$${product.oldPrice.toFixed(
-                            2
-                          )}</span>`
-                        : ""
-                    }
-                  </div>
-                </div>
-              </div>
-            </a>
+    <div class="col-6 col-md-3 product-item"
+         data-brand="${product.brand}"
+         data-color="${product.color}"
+         data-size="${product.size.join(",")}"
+         data-price="${product.price}">
+      <a href="${product.link}" class="text-decoration-none">
+        <div class="product-card position-relative">
+          ${product.sale ? '<span class="badge-sale">SALE</span>' : ""}
+          <img src="${product.img}" class="product-img w-100 rounded-4" alt="${
+    product.title
+  }">
+          
+          <div class="overlay">
+            <div class="social-icons">
+              <a href="https://www.facebook.com/share/1Kdu76f2Yj/?mibextid=wwXIfr" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.instagram.com/tiny.storekh/" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+              <a href="https://www.tiktok.com/@tinystorekh" target="_blank" class="social-icon"><i class="bi bi-tiktok"></i></a>
+              <a href="https://t.me" target="_blank" class="social-icon"><i class="bi bi-telegram"></i></a>
+            </div>
           </div>
-        `;
-}
 
+          <div class="product-info">
+            <div class="product-category">${product.category}</div>
+            <div class="product-title">${product.title}</div>
+            <div class="d-flex align-items-center mb-2">
+              <div class="stars me-2">${renderStars(product.rating)}</div>
+              <small class="text-muted">(${product.rating})</small>
+            </div>
+            <div>
+              <span class="price">$${product.price.toFixed(2)}</span>
+              ${
+                product.oldPrice
+                  ? `<span class="old-price">$${product.oldPrice.toFixed(
+                      2
+                    )}</span>`
+                  : ""
+              }
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+  `;
+}
 // === Filters State ===
 const filters = { brand: "all", color: "all", size: "all", price: "all" };
 
