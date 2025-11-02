@@ -185,7 +185,7 @@ function renderStars(rating) {
 // === Create Product Card ===
 function createCard(product) {
   return `
-          <div class="col-12 col-sm-6 col-lg-4 product-item"
+          <div class=" col-6 col-md-6 col-lg-3 product-item"
                data-brand="${product.brand}"
                data-color="${product.color}"
                data-size="${product.size.join(",")}"
